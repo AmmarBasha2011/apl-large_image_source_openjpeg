@@ -1,20 +1,20 @@
 {
-  "name": "large_image_source_openjpeg",
-  "package": "large-image-source-openjpeg",
-  "version": "1.0.0",
-  "title": "مكتبة large_image_source_openjpeg — مكتبة large_image_source_openjpeg للغة APL للغة APL",
-  "description": "مكتبة large_image_source_openjpeg للغة APL. كلمات عربية للغة APL تلف حزمة large_image_source_openjpeg.",
-  "entry": "large_image_source_openjpeg_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "large-image-source-openjpeg"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "large_image_source_openjpeg"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-large_image_source_openjpeg"
+ "name": "large_image_source_openjpeg",
+ "package": "large-image-source-openjpeg",
+ "version": "1.0.0",
+ "title": "مكتبة large_image_source_openjpeg للغة APL",
+ "description": "مكتبة large_image_source_openjpeg للغة APL. كلمات عربية للغة APL تلف حزمة large_image_source_openjpeg.",
+ "entry": "large_image_source_openjpeg_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "large-image-source-openjpeg"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "large_image_source_openjpeg"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-large_image_source_openjpeg"
 }
